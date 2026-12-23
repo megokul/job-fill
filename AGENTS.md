@@ -6,8 +6,8 @@ Chrome MV3 extension for autofilling job application forms from a local profile.
 
 When working under `E:\MyProjects\`, also consult:
 
-- `E:\MyProjects\skill_repo\AGENTS.md`
-- `E:\MyProjects\skill_repo\INDEX.md`
+- `E:\MyProjects\knowledge_hub\AGENTS.md`
+- `E:\MyProjects\knowledge_hub\INDEX.md`
 
 Capture reusable learnings back to the hub after substantive work (sanitize secrets).
 
